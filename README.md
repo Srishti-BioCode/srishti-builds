@@ -18,13 +18,7 @@ Project	Category
 ✨ Aura Luxe Salon
 	Beauty & Local Business	Luxury service
 
-Project	Category	Key Highlights	Live Preview
-🎓 Achieve Academy
-	EdTech & Coaching Portal	Structured course catalog, batch schedules, faculty spotlight, and zero-friction WhatsApp demo class booking flow.	View Live Site
-✨ Aura Luxe Salon
-	Beauty & Local Business	Luxury service & INR rate card, studio gallery, client testimonials, and interactive appointment booking preview.	View Live Site
 
-🌟 Featured Live ProjectsExport to Sheets
 
 🛠️ Services Offered
 
