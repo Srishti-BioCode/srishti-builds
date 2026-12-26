@@ -12,6 +12,12 @@ Srishti Builds is my personal freelance web studio portfolio designed to showcas
 🌟 Featured Live Projects
 
 
+Project	Category	
+🎓 Achieve Academy
+	EdTech & Coaching Portal	
+✨ Aura Luxe Salon
+	Beauty & Local Business	Luxury service
+
 Project	Category	Key Highlights	Live Preview
 🎓 Achieve Academy
 	EdTech & Coaching Portal	Structured course catalog, batch schedules, faculty spotlight, and zero-friction WhatsApp demo class booking flow.	View Live Site
